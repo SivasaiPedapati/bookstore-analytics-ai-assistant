@@ -1,0 +1,94 @@
+﻿book_id,title,price_gbp,price_inr,rating,availability,book_url,category_id
+1,Sharp Objects,47.82,5499.3,4,In stock,https://books.toscrape.com/catalogue/sharp-objects_997/index.html,1
+2,"In a Dark, Dark Wood",19.63,2257.45,1,In stock,https://books.toscrape.com/catalogue/in-a-dark-dark-wood_963/index.html,1
+3,The Past Never Ends,56.5,6497.5,4,In stock,https://books.toscrape.com/catalogue/the-past-never-ends_942/index.html,1
+4,A Murder in Time,16.64,1913.6,1,In stock,https://books.toscrape.com/catalogue/a-murder-in-time_877/index.html,1
+5,The Murder of Roger Ackroyd (Hercule Poirot #4),44.1,5071.5,4,In stock,https://books.toscrape.com/catalogue/the-murder-of-roger-ackroyd-hercule-poirot-4_852/index.html,1
+6,The Last Mile (Amos Decker #2),54.21,6234.15,2,In stock,https://books.toscrape.com/catalogue/the-last-mile-amos-decker-2_754/index.html,1
+7,That Darkness (Gardiner and Renner #1),13.92,1600.8,1,In stock,https://books.toscrape.com/catalogue/that-darkness-gardiner-and-renner-1_743/index.html,1
+8,Tastes Like Fear (DI Marnie Rome #3),10.69,1229.35,1,In stock,https://books.toscrape.com/catalogue/tastes-like-fear-di-marnie-rome-3_742/index.html,1
+9,A Time of Torment (Charlie Parker #14),48.35,5560.25,5,In stock,https://books.toscrape.com/catalogue/a-time-of-torment-charlie-parker-14_657/index.html,1
+10,A Study in Scarlet (Sherlock Holmes #1),16.73,1923.95,2,In stock,https://books.toscrape.com/catalogue/a-study-in-scarlet-sherlock-holmes-1_656/index.html,1
+11,Poisonous (Max Revere Novels #3),26.8,3082.0,3,In stock,https://books.toscrape.com/catalogue/poisonous-max-revere-novels-3_627/index.html,1
+12,Murder at the 42nd Street Library (Raymond Ambler #1),54.36,6251.4,4,In stock,https://books.toscrape.com/catalogue/murder-at-the-42nd-street-library-raymond-ambler-1_624/index.html,1
+13,Most Wanted,35.28,4057.2,3,In stock,https://books.toscrape.com/catalogue/most-wanted_623/index.html,1
+14,Hide Away (Eve Duncan #20),11.84,1361.6,1,In stock,https://books.toscrape.com/catalogue/hide-away-eve-duncan-20_620/index.html,1
+15,Boar Island (Anna Pigeon #19),59.48,6840.2,3,In stock,https://books.toscrape.com/catalogue/boar-island-anna-pigeon-19_613/index.html,1
+16,The Widow,27.26,3134.9,2,In stock,https://books.toscrape.com/catalogue/the-widow_609/index.html,1
+17,Playing with Fire,13.71,1576.65,3,In stock,https://books.toscrape.com/catalogue/playing-with-fire_602/index.html,1
+18,What Happened on Beale Street (Secrets of the South Mysteries #2),25.37,2917.55,5,In stock,https://books.toscrape.com/catalogue/what-happened-on-beale-street-secrets-of-the-south-mysteries-2_506/index.html,1
+19,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),52.3,6014.5,5,In stock,https://books.toscrape.com/catalogue/the-bachelor-girls-guide-to-murder-herringford-and-watts-mysteries-1_491/index.html,1
+20,Delivering the Truth (Quaker Midwife Mystery #1),20.89,2402.35,4,In stock,https://books.toscrape.com/catalogue/delivering-the-truth-quaker-midwife-mystery-1_464/index.html,1
+21,The Mysterious Affair at Styles (Hercule Poirot #1),24.8,2852.0,4,In stock,https://books.toscrape.com/catalogue/the-mysterious-affair-at-styles-hercule-poirot-1_452/index.html,1
+22,In the Woods (Dublin Murder Squad #1),38.38,4413.7,2,In stock,https://books.toscrape.com/catalogue/in-the-woods-dublin-murder-squad-1_433/index.html,1
+23,The Silkworm (Cormoran Strike #2),23.05,2650.75,5,In stock,https://books.toscrape.com/catalogue/the-silkworm-cormoran-strike-2_280/index.html,1
+24,The Exiled,43.45,4996.75,3,In stock,https://books.toscrape.com/catalogue/the-exiled_247/index.html,1
+25,The Cuckoo's Calling (Cormoran Strike #1),19.21,2209.15,1,In stock,https://books.toscrape.com/catalogue/the-cuckoos-calling-cormoran-strike-1_239/index.html,1
+26,Extreme Prey (Lucas Davenport #26),25.4,2921.0,3,In stock,https://books.toscrape.com/catalogue/extreme-prey-lucas-davenport-26_154/index.html,1
+27,Career of Evil (Cormoran Strike #3),24.72,2842.8,2,In stock,https://books.toscrape.com/catalogue/career-of-evil-cormoran-strike-3_137/index.html,1
+28,The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1),57.7,6635.5,4,In stock,https://books.toscrape.com/catalogue/the-no-1-ladies-detective-agency-no-1-ladies-detective-agency-1_76/index.html,1
+29,The Girl You Lost,12.29,1413.35,5,In stock,https://books.toscrape.com/catalogue/the-girl-you-lost_66/index.html,1
+30,The Girl In The Ice (DCI Erika Foster #1),15.85,1822.75,3,In stock,https://books.toscrape.com/catalogue/the-girl-in-the-ice-dci-erika-foster-1_65/index.html,1
+31,Blood Defense (Samantha Brinkman #1),20.3,2334.5,3,In stock,https://books.toscrape.com/catalogue/blood-defense-samantha-brinkman-1_8/index.html,1
+32,1st to Die (Women's Murder Club #1),53.98,6207.7,1,In stock,https://books.toscrape.com/catalogue/1st-to-die-womens-murder-club-1_2/index.html,1
+33,Chase Me (Paris Nights #2),25.27,2906.05,5,In stock,https://books.toscrape.com/catalogue/chase-me-paris-nights-2_977/index.html,33
+34,Black Dust,34.53,3970.95,5,In stock,https://books.toscrape.com/catalogue/black-dust_976/index.html,33
+35,Her Backup Boyfriend (The Sorensen Family #1),33.97,3906.55,1,In stock,https://books.toscrape.com/catalogue/her-backup-boyfriend-the-sorensen-family-1_896/index.html,33
+36,First and First (Five Boroughs #3),15.97,1836.55,4,In stock,https://books.toscrape.com/catalogue/first-and-first-five-boroughs-3_893/index.html,33
+37,Fifty Shades Darker (Fifty Shades #2),21.96,2525.4,1,In stock,https://books.toscrape.com/catalogue/fifty-shades-darker-fifty-shades-2_892/index.html,33
+38,The Wedding Dress,24.12,2773.8,1,In stock,https://books.toscrape.com/catalogue/the-wedding-dress_864/index.html,33
+39,Suddenly in Love (Lake Haven #1),55.99,6438.85,2,In stock,https://books.toscrape.com/catalogue/suddenly-in-love-lake-haven-1_835/index.html,33
+40,Something More Than This,16.24,1867.6,4,In stock,https://books.toscrape.com/catalogue/something-more-than-this_834/index.html,33
+41,Doing It Over (Most Likely To #1),35.61,4095.15,3,In stock,https://books.toscrape.com/catalogue/doing-it-over-most-likely-to-1_802/index.html,33
+42,The Wedding Pact (The O'Malleys #2),32.61,3750.15,3,In stock,https://books.toscrape.com/catalogue/the-wedding-pact-the-omalleys-2_767/index.html,33
+43,Hold Your Breath (Search and Rescue #1),28.82,3314.3,1,In stock,https://books.toscrape.com/catalogue/hold-your-breath-search-and-rescue-1_700/index.html,33
+44,Dirty (Dive Bar #1),40.83,4695.45,4,In stock,https://books.toscrape.com/catalogue/dirty-dive-bar-1_615/index.html,33
+45,Take Me Home Tonight (Rock Star Romance #3),53.98,6207.7,3,In stock,https://books.toscrape.com/catalogue/take-me-home-tonight-rock-star-romance-3_605/index.html,33
+46,Off the Hook (Fishing for Trouble #1),47.67,5482.05,3,In stock,https://books.toscrape.com/catalogue/off-the-hook-fishing-for-trouble-1_601/index.html,33
+47,A Gentleman's Position (Society of Gentlemen #3),14.75,1696.25,5,In stock,https://books.toscrape.com/catalogue/a-gentlemans-position-society-of-gentlemen-3_584/index.html,33
+48,"Sit, Stay, Love",20.9,2403.5,3,In stock,https://books.toscrape.com/catalogue/sit-stay-love_486/index.html,33
+49,A Girl's Guide to Moving On (New Beginnings #2),31.3,3599.5,1,In stock,https://books.toscrape.com/catalogue/a-girls-guide-to-moving-on-new-beginnings-2_359/index.html,33
+50,The Perfect Play (Play by Play #1),59.99,6898.85,3,In stock,https://books.toscrape.com/catalogue/the-perfect-play-play-by-play-1_352/index.html,33
+51,Dark Lover (Black Dagger Brotherhood #1),12.87,1480.05,1,In stock,https://books.toscrape.com/catalogue/dark-lover-black-dagger-brotherhood-1_319/index.html,33
+52,Changing the Game (Play by Play #2),13.38,1538.7,3,In stock,https://books.toscrape.com/catalogue/changing-the-game-play-by-play-2_317/index.html,33
+53,A Walk to Remember,56.43,6489.45,1,In stock,https://books.toscrape.com/catalogue/a-walk-to-remember_312/index.html,33
+54,The Purest Hook (Second Circle Tattoos #3),12.25,1408.75,1,In stock,https://books.toscrape.com/catalogue/the-purest-hook-second-circle-tattoos-3_271/index.html,33
+55,The Obsession,45.43,5224.45,1,In stock,https://books.toscrape.com/catalogue/the-obsession_268/index.html,33
+56,Reservations for Two,11.1,1276.5,3,In stock,https://books.toscrape.com/catalogue/reservations-for-two_211/index.html,33
+57,Best of My Love (Fool's Gold #20),27.41,3152.15,2,In stock,https://books.toscrape.com/catalogue/best-of-my-love-fools-gold-20_127/index.html,33
+58,Where Lightning Strikes (Bleeding Stars #3),39.77,4573.55,3,In stock,https://books.toscrape.com/catalogue/where-lightning-strikes-bleeding-stars-3_96/index.html,33
+59,This One Moment (Pushing Limits #1),48.71,5601.65,1,In stock,https://books.toscrape.com/catalogue/this-one-moment-pushing-limits-1_88/index.html,33
+60,"Rhythm, Chord & Malykhin",28.34,3259.1,2,In stock,https://books.toscrape.com/catalogue/rhythm-chord-malykhin_47/index.html,33
+61,My Perfect Mistake (Over the Top #1),38.92,4475.8,2,In stock,https://books.toscrape.com/catalogue/my-perfect-mistake-over-the-top-1_35/index.html,33
+62,Listen to Me (Fusion #1),58.99,6783.85,3,In stock,https://books.toscrape.com/catalogue/listen-to-me-fusion-1_29/index.html,33
+63,Imperfect Harmony,34.74,3995.1,4,In stock,https://books.toscrape.com/catalogue/imperfect-harmony_26/index.html,33
+64,Fighting Fate (Fighting #6),39.24,4512.6,3,In stock,https://books.toscrape.com/catalogue/fighting-fate-fighting-6_18/index.html,33
+65,Deep Under (Walker Security #1),47.09,5415.35,5,In stock,https://books.toscrape.com/catalogue/deep-under-walker-security-1_15/index.html,33
+66,Charity's Cross (Charles Towne Belles #4),41.24,4742.6,1,In stock,https://books.toscrape.com/catalogue/charitys-cross-charles-towne-belles-4_12/index.html,33
+67,Bounty (Colorado Mountain #7),37.26,4284.9,4,In stock,https://books.toscrape.com/catalogue/bounty-colorado-mountain-7_9/index.html,33
+68,Tipping the Velvet,53.74,6180.1,1,In stock,https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html,68
+69,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,29.69,3414.35,3,In stock,https://books.toscrape.com/catalogue/forever-and-forever-the-courtship-of-henry-longfellow-and-fanny-appleton_894/index.html,68
+70,A Flight of Arrows (The Pathfinders #2),55.53,6385.95,5,In stock,https://books.toscrape.com/catalogue/a-flight-of-arrows-the-pathfinders-2_876/index.html,68
+71,The House by the Lake,36.95,4249.25,1,In stock,https://books.toscrape.com/catalogue/the-house-by-the-lake_846/index.html,68
+72,Mrs. Houdini,30.25,3478.75,5,In stock,https://books.toscrape.com/catalogue/mrs-houdini_821/index.html,68
+73,The Marriage of Opposites,28.08,3229.2,4,In stock,https://books.toscrape.com/catalogue/the-marriage-of-opposites_759/index.html,68
+74,Glory over Everything: Beyond The Kitchen House,45.84,5271.6,3,In stock,https://books.toscrape.com/catalogue/glory-over-everything-beyond-the-kitchen-house_696/index.html,68
+75,"Love, Lies and Spies",20.55,2363.25,2,In stock,https://books.toscrape.com/catalogue/love-lies-and-spies_622/index.html,68
+76,A Paris Apartment,39.01,4486.15,4,In stock,https://books.toscrape.com/catalogue/a-paris-apartment_612/index.html,68
+77,Lilac Girls,17.28,1987.2,2,In stock,https://books.toscrape.com/catalogue/lilac-girls_597/index.html,68
+78,The Constant Princess (The Tudor Court #1),16.62,1911.3,3,In stock,https://books.toscrape.com/catalogue/the-constant-princess-the-tudor-court-1_493/index.html,68
+79,The Invention of Wings,37.34,4294.1,1,In stock,https://books.toscrape.com/catalogue/the-invention-of-wings_448/index.html,68
+80,World Without End (The Pillars of the Earth #2),32.97,3791.55,4,In stock,https://books.toscrape.com/catalogue/world-without-end-the-pillars-of-the-earth-2_420/index.html,68
+81,The Passion of Dolssa,28.32,3256.8,5,In stock,https://books.toscrape.com/catalogue/the-passion-of-dolssa_351/index.html,68
+82,Girl With a Pearl Earring,26.77,3078.55,1,In stock,https://books.toscrape.com/catalogue/girl-with-a-pearl-earring_322/index.html,68
+83,Voyager (Outlander #3),21.07,2423.05,5,In stock,https://books.toscrape.com/catalogue/voyager-outlander-3_299/index.html,68
+84,The Red Tent,35.66,4100.9,5,In stock,https://books.toscrape.com/catalogue/the-red-tent_273/index.html,68
+85,The Last Painting of Sara de Vos,55.55,6388.25,2,In stock,https://books.toscrape.com/catalogue/the-last-painting-of-sara-de-vos_259/index.html,68
+86,The Guernsey Literary and Potato Peel Pie Society,49.53,5695.95,1,In stock,https://books.toscrape.com/catalogue/the-guernsey-literary-and-potato-peel-pie-society_253/index.html,68
+87,Girl in the Blue Coat,46.83,5385.45,2,In stock,https://books.toscrape.com/catalogue/girl-in-the-blue-coat_160/index.html,68
+88,Between Shades of Gray,20.79,2390.85,5,In stock,https://books.toscrape.com/catalogue/between-shades-of-gray_128/index.html,68
+89,While You Were Mine,41.32,4751.8,5,In stock,https://books.toscrape.com/catalogue/while-you-were-mine_97/index.html,68
+90,The Secret Healer,34.56,3974.4,3,In stock,https://books.toscrape.com/catalogue/the-secret-healer_80/index.html,68
+91,Starlark,25.83,2970.45,3,In stock,https://books.toscrape.com/catalogue/starlark_56/index.html,68
+92,Lost Among the Living,27.7,3185.5,4,In stock,https://books.toscrape.com/catalogue/lost-among-the-living_31/index.html,68
+93,A Spy's Devotion (The Regency Spies of London #1),16.97,1951.55,5,In stock,https://books.toscrape.com/catalogue/a-spys-devotion-the-regency-spies-of-london-1_3/index.html,68
